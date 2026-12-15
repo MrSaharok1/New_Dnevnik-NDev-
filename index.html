@@ -7,7 +7,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         :root {
-            --accent: #3b82f6; /* По умолчанию синий */
+            --accent: #FF0000; /* По умолчанию красный (не используется в цветовой гамме) */
         }
         /* OLED Тема */
         body.dark { background-color: #000000; color: #ffffff; }
@@ -23,7 +23,6 @@
         
         .card { border-width: 1px; transition: all 0.3s ease; }
         
-        /* Стили для ссылок в секретке */
         .secret-link { text-decoration: underline; opacity: 0.8; transition: 0.2s; }
         .secret-link:hover { opacity: 1; color: var(--accent); }
     </style>
@@ -54,16 +53,13 @@
         </div>
 
         <div id="view-content" class="space-y-4">
-            <!-- Здесь данные -->
         </div>
 
-        <!-- Кнопка Инструменты -->
         <div class="mt-12 pt-8 border-t border-zinc-500/20 text-center">
             <button onclick="checkTools()" class="text-sm font-medium opacity-40 hover:opacity-100 transition-opacity">Используемые инструменты</button>
         </div>
     </main>
 
-    <!-- Модальное окно настроек -->
     <div id="modal-settings" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
         <div class="card p-6 rounded-3xl w-full max-w-sm shadow-2xl">
             <h3 class="text-xl font-bold mb-6">Настройки NDev</h3>
